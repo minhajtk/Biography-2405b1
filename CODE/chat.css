@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    font-family: "Kay Pho Du", serif;
+    text-align: center;
+    background: url(./images/heading-background.jpg);
+    padding: 2vh 0;
+    color: white;
+    }
+
+
+main {
+    padding: 20px;
+}
+
+.about, .research, .media {
+    background: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: #35424a;
+}
+h1.website-heading {
+    color: white;
+}
+
+
+img {
+    max-width: 150%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+iframe {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    
+}
+
+
+a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+.nav-link{
+    color:grey!important;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .footer-sections {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #444;
+  }
+  
+  /* Footer About Section */
+  .footer-about {
+    max-width: 300px;
+  }
+  
+  .footer-about h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-about p {
+    font-size: 14px;
+    color: #cccccc;
+  }
+  
+  /* Footer Navigation Links */
+  .footer-nav h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-nav ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-nav ul li {
+    margin-bottom: 10px;
+  }
+  
+  .footer-nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+  }
+  

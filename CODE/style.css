@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+p {
+    font-style: italic;
+}
+
+.lead1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.bio-img{
+    height: 60vh;
+    width: 100%;
+    border-radius: 4vh;
+}
+.flex{
+    display: flex;
+}
+.justify-content-center{
+justify-content: center;
+}
+.align-items-center{
+    align-items: center;
+}
+.flex-direction-row-rev{
+    flex-direction: row-reverse;
+}
+.carousel-left-side{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.carousel-left-side .heading{
+    font-family: "Playfair Display", serif;
+    font-size: 11vh;
+    color: #bfa100;
+    font-weight: 800;
+    text-align: center;
+}
+.carousel-left-side .text{
+    font-size: 5vh;
+}
+.carousel-right-side{
+    width: 30%;
+    border-radius: 25vh;
+}
+.carousel-container{
+    justify-content: space-between;
+    padding: 10vh 20vh;
+}
+.carousel-img{
+    height: 65vh;
+    width: 50vh;
+    border-radius: 3vh;
+}
+.website-heading{
+    font-family: "Kay Pho Du", serif;
+text-align: center;
+background: url(./images/heading-background.jpg);
+padding: 2vh 0;
+color: white;
+}
+.width{
+    width: 100%!important;
+}
+#careerGraph{
+    padding: 0 4vh;
+}
+.nav-link{
+    color:grey!important;
+}
+/* Footer Container */
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 2vh 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-sections {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #444;
+}
+
+/* Footer About Section */
+.footer-about {
+  max-width: 300px;
+}
+
+.footer-about h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  color: #cccccc;
+}
+
+/* Footer Navigation Links */
+.footer-nav h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-nav ul li {
+  margin-bottom: 10px;
+}
+
+.footer-nav ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+/* desktop respnsive view */
+@media only screen and (max-width:960px){
+  .carousel-container{
+    gap: 25px;
+    justify-content: center;
+    padding: 10vh 0;
+  }
+  .carousel-left-side .heading{
+    font-size: 5vh;
+  }
+  .carousel-left-side .text{
+    font-size: 3vh;
+  }
+}
+
+/* mobile ke lie responsive stlyling */
+@media only screen and (max-width:480px){
+  .carousel-container{
+    gap: 15px;
+    justify-content: center;
+    padding: 8vh 0;
+  }
+  .carousel-left-side .heading{
+    font-size: 3vh;
+  }
+  .carousel-left-side .text{
+    font-size: 1vh;
+  }
+  .rows{
+    height: 30vh;
+  }
+
+}

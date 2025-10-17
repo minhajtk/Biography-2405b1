@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="timeline/timeline.css">
+    <script src="timeline/timeline.js"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kay+Pho+Du:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="./footer.css"> -->
+    <style>
+        .container {
+            margin-top: 20px;
+        }
+        canvas {
+            max-width: 100%;
+        }
+    </style>
+    <title>Biography</title>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary top-bar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img width="50" src="images/Science-Logo-Graphics-1-14.jpg" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"> <i class="fa-solid fa-bars"></i></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="home.html">Marie curie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timeline">Personal Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#careerGraph">Career Graph</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="dropdown-item nav-link" href="chat.html">Research Summary</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="dropdown-item nav-link" href="books.html">Books</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="dropdown-item nav-link" href="prize.html">Achivements & Nobel prize</a>
+                    </li>
+                    <!-- <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            
+                        </a> -->
+                       
+                
+            </div>
+        </div>
+    </nav>
+   
+<section class="carousel-container flex align-items-center">
+    <div class="carousel-left-side">
+        <span class="heading">Marie Curie: A Trailblazing Scientist</span>
+        <span class="text">"One never notices what has been done; one can only see what remains to be done."</span>
+    </div>
+    <div class="carousel-right-side">
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="./images/XhC4ywJDeW8uDuOqVS80--1--njix6.webp" class="d-block w-100 carousel-img" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="./images/rFrsGKYxhN2RO4zzHo1e--1--zompz.webp" class="d-block w-100 carousel-img" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="./images/UBUtrcqhrefuwO8qh50f--1--ubfv6_2x-real-esrgan-x4-plus.webp" class="d-block w-100 carousel-img" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+    </div>
+</section>
+<div class="timeline-container"></div>
+<h1 class="website-heading">Marie Curie's Timeline</h1>
+<div class="timeline" id="timeline">
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>BIRTH</h2>
+                
+                <p>Born in Warsaw, Poland.</p>
+                
+                
+            </div>
+            <img src="./images/images (9).jfif" alt="" class="timeline-img">
+        </div>
+        
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>EDUCATION</h2>
+                <p>Moved to Paris to study at Sarbonne University</p>
+            </div>
+            
+            <img src="./images/3e034cbc-9ce7-4426-8260-aa5b91bf705f.jpg" alt="" class="timeline-img">
+        </div>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>MARITUAL STATUS</h2>
+                <p>Married Pierre</p>
+            </div>
+            
+            <img src="./images/marie-curie-pierre-curie.jpg" alt="" class="timeline-img">
+        </div>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>RESEARCH</h2>
+                <p>Discovered Polonium and Radium</p>
+            </div>
+            
+            <img src="./images/images (8).jfif" alt="" class="timeline-img">
+        </div>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>NOBEL PRICE IN PHYSICS</h2>
+                <p>Awarded the Nobel Prize in Physics</p>
+            </div>
+            
+            <img src="./images/marie-curie-cartoon-character-receives-nobel-prize_1308-159995.avif" alt="" class="timeline-img">
+        </div>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>NOBEL PRIZE IN CHEMISTRY</h2>
+                <p>Awarded the Nobel Priza in Chemistry</p>
+            </div>
+            
+            <img src="./images/cartoon.avif" alt="" class="timeline-img">
+        </div>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-content flex">
+            <div class="timeline-content-left">
+                <h2>DEATH</h2>
+                <p>Passed away due to complication from radiation exposuyre</p>
+            </div>
+            
+            <img src="./images/Marie-Curie.png" alt="" class="timeline-img">
+        </div>
+    </div>
+</div>
+</div>
+    
+
+  
+    <!----------------- bio details wala hissa --------------------->
+
+
+    <div class="canvas" > 
+        <h1 class="website-heading">Marie Curie's Struggle</h1>
+        </h2>
+        <canvas id="careerGraph"></canvas>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<canvas id="careerGraph" width="400" height="200"></canvas>
+<script>
+    var ctx = document.getElementById('careerGraph').getContext('2d');
+    var careerGraph = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: ['1891', '1898', '1903', '1911', '1914', '1935'], // Milestone years
+            datasets: [{
+                label: 'Marie Curie Career Milestones',
+                data: [1, 2, 3, 4, 5, 6], // Corresponding milestones
+                borderColor: 'rgba(75, 192, 192, 1)',
+                backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                fill: true
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                x: {
+                    title: {
+                        display: true,
+                        text: 'Year'
+                    }
+                },
+                y: {
+                    title: {
+                        display: true,
+                        text: 'Milestones'
+                    },
+                    ticks: {
+                        callback: function(value, index, values) {
+                            switch (value) {
+                                case 1: return 'Studied at the Sorbonne';
+                                case 2: return 'Discovered Polonium and Radium';
+                                case 3: return 'Nobel Prize in Physics';
+                                case 4: return 'Nobel Prize in Chemistry';
+                                case 5: return 'Founded the Radium Institute';
+                                case 6: return 'Died from radiation exposure';
+                                default: return '';
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    });
+</script>
+<footer>
+    <div class="footer-container">
+      <div class="footer-sections">
+        <!-- About Section -->
+        <div class="footer-about">
+          <h4>About Marie Curie</h4>
+          <p>Marie Curie, a pioneer in the field of radioactivity, was the first woman to win a Nobel Prize and remains the only person awarded Nobel Prizes in both Physics and Chemistry.</p>
+        </div>
+        
+        <!-- Navigation Links Section -->
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="prize.html">Achivements & Nobel prize</a></li>
+            <li><a href="chat.html">Research Summary</a></li>
+            <li><a href="#contact">Contact (+92 3122975837)</a></li>
+          </ul>
+        </div>
+        
+        <!-- Social Media Links Section -->
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <ul style="list-style:none;display: flex;gap: 15px;padding: 0;">
+            <li><a  style="color: white;" href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F"><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a  style="color: white;" href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a></li>
+            <li><a  style="color: white;" href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a  style="color: white;" href="https://pk.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a></li>
+          </ul>
+        </div>
+      </div>
+  
+      <!-- Footer Bottom Section -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 Marie Curie Website | All Rights Reserved</p>
+        <p>Designed by YourName</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://kit.fontawesome.com/3dd7c864df.js" crossorigin="anonymous"></script>
+
+        
+</body>
+
+</html>

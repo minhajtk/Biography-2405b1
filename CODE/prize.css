@@ -1,0 +1,284 @@
+
+p {
+    font-style: italic;
+}
+
+.lead1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.bio-img{
+    position: relative;
+    top: -60px;
+    height: 67vh;
+    width: 76%;
+    border-radius: 4vh;
+    left: 81px;
+}
+
+.flex-direction-row-rev{
+    flex-direction: row-reverse;
+}
+
+
+
+
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 2vh 0;
+  font-family: 'Arial', sans-serif;
+  margin-top: 16vh;
+}
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .footer-sections {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #444;
+  }
+  
+  /* Footer About Section */
+  .footer-about {
+    max-width: 300px;
+  }
+  
+  .footer-about h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-about p {
+    font-size: 14px;
+    color: #cccccc;
+  }
+  
+  /* Footer Navigation Links */
+  .footer-nav h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-nav ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-nav ul li {
+    margin-bottom: 10px;
+  }
+  
+  .footer-nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+  }
+
+  img.marie-image1 {
+    
+    height: 79vh;
+    
+    border-radius: 5vh;
+    
+    width: 81vh;
+}
+
+
+h1.haeding-text1 {
+  font-size: xxx-large;
+  font-family: math;
+  color: darkgoldenrod;
+  /* padding-left: 11vh; */
+  /* width: 40%; */
+  
+}
+.prize-box1{
+  width: 40%;
+}
+
+/* .col-md-5.lead1 {
+  display: flex;
+  margin-left: 6vh;
+  margin-top: 22vh;
+} */
+
+p.pharagraph1 {
+  
+  font-size: larger;
+  font-family: emoji;
+  
+}
+
+h2.heading2 {
+  /* position: relative; */
+  text-align: center;
+  top: -49vh;
+  font-family: fangsong;
+  color: aliceblue;
+  font-size: xx-large;
+  /* width: 210vh; */
+  left: -19vh;
+  height: 16vh;
+  background: url(./images/heading-background.jpg);
+  padding: 5vh;
+  margin-bottom: 3rem;
+}
+
+.nobel-prize-cards-container.row {
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+img.card-img-top3 {
+  position: relative;
+  width: 61vh;
+  height: 39vh;
+  left: -2vh;
+}
+
+.card.col1 {
+  position: relative;
+  width: 63vh;
+  /* left: -5vh; */
+}
+
+img.card-img-top1 {
+  position: relative;
+  width: 63vh;
+  left: -2vh;
+  height: 37vh;
+}
+
+.card.col2 {
+  position: relative;
+  width: 57vh;
+  left: 0vh;
+}
+
+img.card-img-top2 {
+  position: relative;
+  left: -2vh;
+  width: 57vh;
+  height: 37vh;
+}
+
+.card.col3 {
+  /* position: relative; */
+  width: 61vh;
+  /* top: -83vh; */
+  /* left: 126vh; */
+}
+
+h5.card-text1 {
+  display: flex;
+  color: darkgoldenrod;
+  font-size: x-large;
+}
+
+h1.heading3 {
+  position: relative;
+  text-align: center;
+  color: aliceblue;
+  font-family: auto;
+  background: url(./images/heading-background.jpg);
+  width: 210vh;
+  height: 16vh;
+  padding: 4vh;
+  margin-top: 3rem;
+}
+
+h2.heading4 {
+  display: flex;
+  margin-left: 9vh;
+  margin-top: 22vh;
+  font-family: serif;
+  color: darkgoldenrod;
+  font-size: 6vh;
+}
+
+p.pharagraph3 {
+  display: flex;
+  width: 77vh;
+  margin-left: 116vh;
+  font-size: larger;
+}
+
+p.pharagraph2 {
+  display: flex;
+  width: 67vh;
+  margin-left: 10vh;
+  font-size: larger;
+  margin-top: 2vh;
+}
+
+img.marie-image2 {
+  display: flex;
+  margin-left: 105vh;
+  margin-top: -42vh;
+  border-radius: 4vh;
+}
+
+h2.heading5 {
+  display: flex;
+  margin-left: 115vh;
+  margin-top: 22vh;
+  font-family: auto;
+  font-size: 6vh;
+  color: darkgoldenrod;
+}
+
+img.marie-image3 {
+  display: flex;
+  margin-top: -43vh;
+  margin-left: 10vh;
+  width: 88vh;
+  border-radius: 5vh;
+}
+
+h2.haeding6 {
+  display: flex;
+  margin-left: 15vh;
+  padding-top: 20vh;
+  font-family: emoji;
+  color: darkgoldenrod;
+  font-size: 6vh;
+}
+
+p.pharagraph4 {
+  display: flex;
+  margin-left: 15vh;
+  width: 73vh;
+  font-size: larger;
+}
+
+img.marie-image4 {
+  display: flex;
+  margin-left: 106vh;
+  margin-top: -46vh;
+  width: 95vh;
+  height: 51vh;
+  border-radius: 7vh;
+}
+.prize-container{
+  display: flex;
+  align-items: center;
+  padding: 5vh 21vh;
+  gap: 3vh;
+  justify-content: space-between;
+}
+.row{
+  flex-wrap: nowrap!important;
+}
